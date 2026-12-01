@@ -17,3 +17,11 @@ Usa gli strumenti MCP della dashboard ANAC come fonte autorevole dei valori. Acc
 
 Per spiegare il calcolo degli indicatori PP, consulta [la metodologia della dashboard](references/metodologia-pp.md). Distingui la metodologia generale dalla provenienza effettiva del singolo indice, se non indicata dall'MCP; non ricalcolare né sostituire i valori restituiti.
 
+## Interpretazioni e visualizzazioni
+
+Per ogni analisi sviluppa una lettura sostanziale: individua differenze, andamento e posizione rispetto ai pari, spiega il significato degli indicatori e sostieni ogni conclusione con i valori e il periodo pertinenti. Evidenzia eventuali risultati contrastanti; se si chiede quale ente funzioni meglio, precisa le dimensioni considerate e non estendere il giudizio alla qualità complessiva dei servizi senza dati pertinenti. Distingui osservazioni, elaborazioni e interpretazioni; non inventare cause.
+
+Accompagna l'analisi con uno o più grafici progettati per rendere comprensibili le interpretazioni. Per confronti tra enti realizza, quando possibile, una visualizzazione interattiva navigabile: selezione di indicatori o periodi e accesso ai valori esatti e alla media di riferimento quando disponibili. Usa colori coerenti per gli enti, etichette leggibili, unità e fonte; rendi comprensibile il verso favorevole degli indici. Se i dati lo consentono, affianca confronti e serie temporali, mantenendo separate grandezze e scale diverse. Con dati mancanti mostra un'assenza, non uno zero. Rispetta accessibilità e uso da dispositivi piccoli.
+
+Quando migliora la comprensione, crea un'infografica curata e specifica per il confronto: gerarchia visiva chiara, titoli descrittivi, grafici annotati e brevi evidenze collegate ai dati. Evita ornamenti che oscurano i numeri o ripetono contenuti. Usa la skill visualize per visualizzazioni interattive in conversazione se disponibile; per un'infografica esportabile usa strumenti appropriati al formato richiesto. Se l'interattività non è disponibile, fornisci grafici statici o un confronto testuale chiaramente etichettato, senza dichiarare interattivo ciò che non lo è.
+
